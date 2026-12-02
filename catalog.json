@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:24:17Z",
+  "generatedAt": "2026-12-02T02:48:55Z",
   "products": [
     {
       "id": "zoro-327-standard",
@@ -414,27 +414,27 @@
   ],
   "offers": [
     {
-      "id": "834326d9952a4ef866cc1313bd6cad263988a897cd4cab60e5101c594b559a28",
+      "id": "75f4b9481b340cd837589b4678b0a20447cf06d46620b0ae8344ca67aa5b1f59",
       "productId": "zoro-bitty-sanji-2pack",
       "seller": "EMP",
       "url": "https://www.emp-online.it/p/zoro-%26-sanji-%28bitty-pop%21%29-vinyl-figurines-%282-pack%29/595665.html",
       "priceCents": 799,
       "shippingCents": null,
       "currency": "EUR",
-      "observedAt": "2026-11-30T19:24:17Z",
+      "observedAt": "2026-12-02T02:48:55Z",
       "inStock": false,
       "condition": "new_boxed",
       "guaranteedVariant": true
     },
     {
-      "id": "cdc25bcb673c1b14e4627bfca754a6af76bbd0277a4ad16dd705a4f4850c7c59",
+      "id": "15b43df7f766175843ed1772b1534b2393a7668a7d94ae3fc36cb3c9e8c492e9",
       "productId": "zoro-1879-live-action",
       "seller": "EMP",
       "url": "https://www.emp-online.it/p/zoro-%28pop%21%29-vinyl-figurine-1879/592001.html",
       "priceCents": 1799,
       "shippingCents": null,
       "currency": "EUR",
-      "observedAt": "2026-11-30T19:24:17Z",
+      "observedAt": "2026-12-02T02:48:55Z",
       "inStock": true,
       "condition": "new_boxed",
       "guaranteedVariant": true
