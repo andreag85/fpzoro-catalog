@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:48:55Z",
+  "generatedAt": "2026-12-03T07:37:14Z",
   "products": [
     {
       "id": "zoro-327-standard",
@@ -376,6 +376,20 @@
       ]
     },
     {
+      "id": "zoro-discovered-e0b04092e31a9484",
+      "name": "Roronoa Zoro Vinyl Figurine 2568",
+      "variant": "Da verificare",
+      "line": "Da verificare",
+      "verified": false,
+      "images": [
+        "https://www.emp-online.it/dw/image/v2/BBQV_PRD/on/demandware.static/-/Sites-master-emp/default/dw956f2159/images/6/0/3/0/603039a.jpg?sw=350&sh=400&sm=fit&sfrm=png"
+      ],
+      "sources": [
+        "https://www.emp-online.it/p/roronoa-zoro-vinyl-figurine-2568/603039.html"
+      ],
+      "description": "Rilevato automaticamente; verificare variante fisica e foto prima di confermare."
+    },
+    {
       "id": "zoro-discovered-5cb9ccf1fdcd3dd6",
       "name": "Zoro · novità da verificare",
       "variant": "Da verificare",
@@ -410,31 +424,43 @@
         "https://funko.com/pop-roronoa-zoro-kid/94717.html"
       ],
       "description": "Rilevato automaticamente; verificare variante fisica e foto prima di confermare."
+    },
+    {
+      "id": "zoro-discovered-7c9ef4bf0e182f8c",
+      "name": "Zoro · novità da verificare",
+      "variant": "Da verificare",
+      "line": "Da verificare",
+      "verified": false,
+      "images": [],
+      "sources": [
+        "https://funko.com/pop-nooks-roronoa-zoro/96103.html"
+      ],
+      "description": "Rilevato automaticamente; verificare variante fisica e foto prima di confermare."
     }
   ],
   "offers": [
     {
-      "id": "75f4b9481b340cd837589b4678b0a20447cf06d46620b0ae8344ca67aa5b1f59",
+      "id": "93e0d3d72f50e55d8eb50a78249483487107fe45062d0e70aa8b09a0727df6d7",
       "productId": "zoro-bitty-sanji-2pack",
       "seller": "EMP",
       "url": "https://www.emp-online.it/p/zoro-%26-sanji-%28bitty-pop%21%29-vinyl-figurines-%282-pack%29/595665.html",
       "priceCents": 799,
       "shippingCents": null,
       "currency": "EUR",
-      "observedAt": "2026-12-02T02:48:55Z",
+      "observedAt": "2026-12-03T07:37:14Z",
       "inStock": false,
       "condition": "new_boxed",
       "guaranteedVariant": true
     },
     {
-      "id": "15b43df7f766175843ed1772b1534b2393a7668a7d94ae3fc36cb3c9e8c492e9",
+      "id": "bf1a0b20c78d8caf7ae7299c11b9bbb413cb16c1a0be958da78544ff90fea323",
       "productId": "zoro-1879-live-action",
       "seller": "EMP",
       "url": "https://www.emp-online.it/p/zoro-%28pop%21%29-vinyl-figurine-1879/592001.html",
       "priceCents": 1799,
       "shippingCents": null,
       "currency": "EUR",
-      "observedAt": "2026-12-02T02:48:55Z",
+      "observedAt": "2026-12-03T07:37:14Z",
       "inStock": true,
       "condition": "new_boxed",
       "guaranteedVariant": true
@@ -442,6 +468,7 @@
   ],
   "sourceWarnings": [
     "Copertura in ampliamento; prezzi richiesti, non vendite concluse.",
+    "Scheda non aggiornata: funko.com (HTTPError).",
     "Scheda non aggiornata: funko.com (HTTPError).",
     "Scheda non aggiornata: funko.com (HTTPError).",
     "Scheda non aggiornata: funko.com (HTTPError)."
